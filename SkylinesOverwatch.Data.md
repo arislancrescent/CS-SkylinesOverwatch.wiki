@@ -2,15 +2,21 @@ Singleton: `SkylinesOverwatch.Data.Instance`
 
 ## General Notes
 
-1. All IDs belong to active entries, except for the `-Removed` ones
+1. All IDs belong to active entries, except for the `-Removed` ones... obviously.
 
-2. `CitizenManager` has two parts: `m_citizens` and `m_instances` 
+2. `CitizenManager` has two parts: `m_citizens` and `m_instances`
  
-    * `m_citizens` contains all humans (no animals) simulated in the game world. All stats are calculated for these. If you want to do anything that's stat-based, use these. Just be aware that even if an entry is active, Citizen.Info might not exist.
+    * `m_citizens` contains all humans (no animals) simulated in the game world. All stats are calculated for these. If you want to do anything that's stat-based, use these. Just be aware that even if an entry is active, Citizen.Info might not exist. Do a `null` check.
 
-    * `m_instances` contains all humans and animals currently visually presented. Only travel position is calculated for these. If you want to remove something visually, this is what you need.
+    * `m_instances` contains all humans and animals currently visually presented. Only travel position is calculated for these. If you only want to remove something visually, this is what you need.
 
-3. Even though IDs reported by Skylines Overwatch are generally active, you should not blindly assume that. By the time your mod receives the IDs, one of them might no longer be active. At least do a sanity check on `m_flag`.
+    * You can go between `m_citizens` entries and `m_instances` entries.
+
+3. Even though IDs reported by Skylines Overwatch are active, you should not blindly assume that. By the time your mod receives the IDs, one of them might no longer be active. At least do a sanity check on `m_flag`.
+
+4. Absent a very good reason, you should not be iterating through anything other than `-Updated` and `-Removed`. Those are the change deltas and are usually sufficient for your needs. The others should be used to determine whether your own records contain invalid entries. If your current design doesn't work with deltas, try changing your design first so it does, before resorting to iterating through full lists. Of course, if the list is very small generally and your calculations are simple, it should be fine to iterate through the others.
+
+5. If you want efficiency and responsiveness, process the deltas on every update. It's not recommended to "poll" the data at predetermined intervals. If you choose to go down the polling route, it's much better to base the gap on update counts, rather than milliseconds. Remember, the game can't throttle your mod if you set a fixed time interval.
 
 ## Buildings
 
