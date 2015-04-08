@@ -50,7 +50,8 @@ Source: `Singleton<BuildingManager>.instance.m_buildings.m_buffer`
 
         * `ushort[] OfficeBuildings`
 
-        * `ushort[] PrivateOther`
+        * `ushort[] PrivateOther`  
+Want to know where all the tourists come from? Here.
 
 * `ushort[] BuildingsAbandoned`
 
@@ -123,6 +124,10 @@ Source: `Singleton<CitizenManager>.instance.m_citizens.m_buffer`
 ## Animals
 
 Source: `Singleton<CitizenManager>.instance.m_instances.m_buffer`
+
+Yes, animals are "citizens". 
+
+The primary types, e.g., birds, livestocks, etc., are determined through AI type reflection. Those are guaranteed to be accurate. The subtypes, e.g., seagulls, cows, etc., are determined by string matching on prefabs. There is currently an unconfirmed risk: the string matching is done on GetLocalizedTitle(). I need someone to test this on a non-English version of C:S to confirm the validity of this risk. 
 
 * `ushort[] Animals`
 
