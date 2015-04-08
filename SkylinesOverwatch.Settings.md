@@ -1,6 +1,6 @@
 Singleton: `SkylinesOverwatch.Settings.Instance`
 
-## Debug
+## Instance.Debug
 
 `true` turns on debugging  
 `false` turns off debugging (default). You cannot set it to `false`
@@ -10,7 +10,7 @@ Singleton: `SkylinesOverwatch.Settings.Instance`
 * `Debug.HumanMonitor`
 * `Debug.AnimalMonitor`
 
-## Disabled
+## Instance.Disabled
 
 `true` turns off a monitor (default). You cannot set it to `true`  
 `false` turns on a monitor
@@ -19,7 +19,7 @@ You need to explicitly turn on the monitors that you need. Make sure you turn on
 
 * `Disabled.BuildingMonitor`
     
-    * `Disabled.PlayerBuildings`
+    * `Disabled.PlayerBuildings`  
         * `Disabled.Cemeteries`
         * `Disabled.LandfillSites`
         * `Disabled.FireStations`
@@ -28,14 +28,14 @@ You need to explicitly turn on the monitors that you need. Make sure you turn on
         * `Disabled.Parks`
         * `Disabled.PlayerOther`
 
-    * `Disabled.PrivateBuildings`
+    * `Disabled.PrivateBuildings`  
         * `Disabled.ResidentialBuildings`
         * `Disabled.CommercialBuildings`
         * `Disabled.IndustrialBuildings`
         * `Disabled.OfficeBuildings`
         * `Disabled.PrivateOther`
 
-    * `Disabled.DeadStatus`
+    * `Disabled.DeadStatus`  
     * `Disabled.GarbageStatus`
     * `Disabled.FireStatus`
     * `Disabled.CrimeStatus`
