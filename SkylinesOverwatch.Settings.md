@@ -13,12 +13,12 @@ Singleton: `SkylinesOverwatch.Settings.Instance`
 
 * `AnimalMonitor`
 
-## Disabled
+## Enable
 
-`true` turns off a monitor (default). You cannot set it to `true`  
-`false` turns on a monitor
+`true` turns on a monitor
+`false` turns off a monitor (default). You cannot set it to `false`  
 
-You need to explicitly turn on the monitors that you need. Make sure you turn on the entire hierarchy. For example, if you want to track cemeteries, it is not enough to just set `Disabled.Cemeteries` to false. You have to set `Disabled.PlayerBuildings` and `Disabled.BuildingMonitor` to false as well.
+You need to explicitly turn on the monitors that you need. Make sure you turn on the entire hierarchy. For example, if you want to track cemeteries, it is not enough to just set `Enable.Cemeteries` to true. You have to set `Enable.PlayerBuildings` and `Enable.BuildingMonitor` to true as well.
 
 Note that you don't have to specify the exact animal to monitor, e.g., seagulls, cows, etc., as long as you enable the animal's category, e.g., birds, livestocks, etc. This is because the exact animals are not actual types; they are prefabs. Monitors are only set at the type level.
 
