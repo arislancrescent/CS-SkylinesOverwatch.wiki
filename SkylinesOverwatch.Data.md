@@ -1,1 +1,1 @@
-SkylinesOverwatch.Data
+Singleton: `SkylinesOverwatch.Data.Instance`
