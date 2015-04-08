@@ -15,7 +15,7 @@ Singleton: `SkylinesOverwatch.Settings.Instance`
 
 ## Enable
 
-`true` turns on a monitor
+`true` turns on a monitor  
 `false` turns off a monitor (default). You cannot set it to `false`  
 
 You need to explicitly turn on the monitors that you need. Make sure you turn on the entire hierarchy. For example, if you want to track cemeteries, it is not enough to just set `Enable.Cemeteries` to true. You have to set `Enable.PlayerBuildings` and `Enable.BuildingMonitor` to true as well.
