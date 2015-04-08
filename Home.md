@@ -12,3 +12,5 @@ Contains accessors to enable specific monitoring categories
 Attached mods can use this to determine whether a game has been loaded using `Helper.Instance.GameLoaded`
 
 ## Usage Samples
+
+* [[ARIS] Early Death](https://github.com/arislancrescent/CS-EarlyDeath)
