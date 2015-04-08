@@ -1,4 +1,4 @@
-## SkylinesOverwatch API Documentation
+## Skylines Overwatch API Documentation
 
 Namespace: `SkylinesOverwatch`
 
