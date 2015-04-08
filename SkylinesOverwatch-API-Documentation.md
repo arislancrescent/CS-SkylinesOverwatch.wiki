@@ -1,7 +1,5 @@
 Namespace: `SkylinesOverwatch`
 
-## Accessible Classes
-
 `Data` Contains all monitored data 
 
 `Settings` Contains accessors to enable specific monitoring categories
