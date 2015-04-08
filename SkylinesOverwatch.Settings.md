@@ -5,13 +5,13 @@ Singleton: `SkylinesOverwatch.Settings.Instance`
 `true` turns on debugging  
 `false` turns off debugging (default). You cannot set it to `false`
 
-* `Debug.BuildingMonitor`
+* `BuildingMonitor`
 
-* `Debug.VehicleMonitor`
+* `VehicleMonitor`
 
-* `Debug.HumanMonitor`
+* `HumanMonitor`
 
-* `Debug.AnimalMonitor`
+* `AnimalMonitor`
 
 ## Disabled
 
