@@ -10,3 +10,5 @@ Contains accessors to enable specific monitoring categories
 
 * **SkylinesOverwatch.Helper**  
 Attached mods can use this to determine whether a game has been loaded using `Helper.Instance.GameLoaded`
+
+## Sample Implementations
