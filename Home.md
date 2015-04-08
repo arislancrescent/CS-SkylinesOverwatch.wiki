@@ -12,3 +12,9 @@ Attached mods can use this to determine whether a game has been loaded using `He
 ## Usage Samples
 
 * [[ARIS] Early Death](https://github.com/arislancrescent/CS-EarlyDeath)
+
+* [[ARIS] Remove Seagulls](https://github.com/arislancrescent/CS-RemoveSeagulls)
+
+* [[ARIS] Remove Cows](https://github.com/arislancrescent/CS-RemoveCows)
+
+* [[ARIS] Remove Pigs](https://github.com/arislancrescent/CS-RemovePigs)
