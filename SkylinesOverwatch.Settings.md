@@ -1,1 +1,1 @@
-SkylinesOverwatch.Settings
+Singleton: `SkylinesOverwatch.Settings.Instance`
