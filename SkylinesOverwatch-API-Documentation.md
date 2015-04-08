@@ -1,7 +1,10 @@
 Namespace: `SkylinesOverwatch`
 
-`Data` Contains all monitored data 
+* **[[SkylinesOverwatch.Data|SkylinesOverwatch.Data]]**  
+Contains all monitored data 
 
-`Settings` Contains accessors to enable specific monitoring categories
+* **[[SkylinesOverwatch.Settings|SkylinesOverwatch.Settings]]**  
+Contains accessors to enable specific monitoring categories
 
-`Helper` Attached mods can use this to determine whether a game has been loaded using `Helper.Instance.GameLoaded`
+* **SkylinesOverwatch.Helper**  
+Attached mods can use this to determine whether a game has been loaded using `Helper.Instance.GameLoaded`
