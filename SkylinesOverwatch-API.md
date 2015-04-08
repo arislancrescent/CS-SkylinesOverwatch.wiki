@@ -1,10 +1,8 @@
-# [ARIS] Skylines Overwatch API
-
 Namespace: `SkylinesOverwatch`
 
 ## Accessible Classes
 
-`Data` Contains all monitored data
+`Data` Contains all monitored data 
 
 `Settings` Contains accessors to enable specific monitoring categories
 
