@@ -6,10 +6,6 @@ Source: `Singleton<BuildingManager>.instance.m_buildings.m_buffer`
 
 * `ushort[] Buildings`
 
-* `ushort[] BuildingsUpdated`
-
-* `ushort[] BuildingsRemoved`
-
     * `ushort[] PlayerBuildings`
 
         * `ushort[] Cemeteries`
@@ -50,15 +46,15 @@ Source: `Singleton<BuildingManager>.instance.m_buildings.m_buffer`
 
 * `ushort[] BuildingsWithSick`
 
+* `ushort[] BuildingsUpdated`  
+
+* `ushort[] BuildingsRemoved`  
+
 ## Vehicles
 
 Source: `Singleton<VehicleManager>.instance.m_vehicles.m_buffer`
 
 * `ushort[] Vehicles`
-
-* `ushort[] VehiclesUpdated`
-
-* `ushort[] VehiclesRemoved`
 
     * `ushort[] Cars`
 
@@ -84,33 +80,33 @@ Source: `Singleton<VehicleManager>.instance.m_vehicles.m_buffer`
 
     * `ushort[] VehicleOther`
 
+* `ushort[] VehiclesUpdated`  
+
+* `ushort[] VehiclesRemoved`  
+
 ## Humans
 
 Source: `Singleton<CitizenManager>.instance.m_citizens.m_buffer`
 
 * `uint[]   Humans`
 
-* `uint[]   HumansUpdated`
+    * `uint[]   Residents`
 
-* `uint[]   HumansRemoved`
+    * `uint[]   ServicePersons`
 
-* `uint[]   Residents`
+    * `uint[]   Tourists`
 
-* `uint[]   ServicePersons`
+    * `uint[]   HumanOther`
 
-* `uint[]   Tourists`
+* `uint[]   HumansUpdated`  
 
-* `uint[]   HumanOther`
+* `uint[]   HumansRemoved`  
 
 ## Animals
 
 Source: `Singleton<CitizenManager>.instance.m_instances.m_buffer`
 
 * `ushort[] Animals`
-
-* `ushort[] AnimalsUpdated`
-
-* `ushort[] AnimalsRemoved`
 
     * `ushort[] Birds`
 
@@ -135,3 +131,7 @@ Source: `Singleton<CitizenManager>.instance.m_instances.m_buffer`
         * `ushort[] Moose`
 
     * `ushort[] AnimalOther`
+
+* `ushort[] AnimalsUpdated`  
+
+* `ushort[] AnimalsRemoved`
