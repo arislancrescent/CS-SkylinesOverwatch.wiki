@@ -24,9 +24,9 @@ These are usage samples. They are designed to demonstrate several principles of 
 
 2. Monitor distinction. Skylines Overwatch has two types of monitors: class-based and prefab-based. 
 
- `Remove Seagulls` and `Remove Cows` demonstrate the first type. You can see in the code how each of them needs to enable different monitors to get the data they need. 
+ _[ARIS] Remove Seagulls_ and _[ARIS] Remove Cows_ demonstrate the first type. You can see in the code how each of them needs to enable different monitors to get the data they need. 
 
- `Remove Cows` and `Remove Pigs` demonstrate the second type. Cows and pigs are both livestock and fall under the LivestockAI class. Skylines Overwatch distinguishes them through their prefab IDs. Since monitors are on a class level, there are no specific monitors to enable when you are querying for a specific prefab type.
+ _[ARIS] Remove Cows_ and _[ARIS] Remove Pigs_ demonstrate the second type. Cows and pigs are both livestock and fall under the LivestockAI class. Skylines Overwatch distinguishes them through their prefab IDs. Since monitors are on a class level, there are no specific monitors to enable when you are querying for a specific prefab type.
 
 ### Someone claimed Skylines Overwatch is malicious, a virus, snake oil, etc. Is it true?
 
