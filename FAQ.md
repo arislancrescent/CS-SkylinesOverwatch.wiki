@@ -28,6 +28,14 @@ These are usage samples. They are designed to demonstrate several principles of 
 
  _[ARIS] Remove Cows_ and _[ARIS] Remove Pigs_ demonstrate the second type. Cows and pigs are both livestock and fall under the LivestockAI class. Skylines Overwatch distinguishes them through their prefab IDs. Since monitors are on a class level, there are no specific monitors to enable when you are querying for a specific prefab type.
 
+### How come the code looks so simple?
+
+Because it is a simple task serving a simple purpose. This is a framework for obtaining active entries within the game world, not a programming platform that allows you anything and everything from changing a building's name to creating Half Life 3 out of Cities: Skylines. For a given task, the simpler the code, the better.
+
+### Did you spend more time writing this Wiki than programming Skylines Overwatch?
+
+No. Not even close. The programming, testing, balancing, etc. took way longer. However, many aspects require additional explanation. That's why this Wiki is so long. Think of it this way, do you find it odd that the explanation for E=mc2 is 1,000,000,000 times longer than the equation itself?
+
 ### Someone claimed Skylines Overwatch is malicious, a virus, snake oil, etc. Is it true?
 
 People have the freedom to say whatever they want, regardless of how ridiculous it may be. This is not a blackbox project; it's open source. Anyone can take a look through the code and decide for themselves whether those claims are true or not. With that said, it is my opinion that the people who are making those nonsensical claims lack in either technical competence or integrity... or both. I sincerely hope they will land a job in the gaming industry soon or wherever they are trying so hard to get into, so they can mature as a person and grow out of petty imaginary power struggles over something that's supposed to be fun and enjoyable :)
