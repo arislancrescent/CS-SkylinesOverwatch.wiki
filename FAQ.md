@@ -6,7 +6,7 @@ This depends on what your mod needs. Skylines Overwatch watches over your city f
 
 Much of the existing mods and mod ideas resolve around changing some aspect of an already created asset, such as a building, a vehicle, or a resident. Without an easy way to directly access the active IDs, many mods are overriding the underlying game code to achieve their changes in an efficient manner. However, only one mod can override one particular game code at a time. This means some mods cannot work together, even though their changes are conceptually compatible. Skylines Overwatch gives modders the ability to access active IDs easily, so many of them don't have to resort to overriding Colossal Order's code.
 
-Tying off the same vein, replacing game code can leave residual problems. For example, if a replacement code does not properly deserialize just the original data and adds its own data into the mix, the game could fail to load if the mod is disabled or gone. By offering a suitable, non-intrusive alternative to make the changes modders want, Skylines Overwatch can help reducing the number of mods that override the underlying code.
+Tying off the same vein, replacing game code can leave residual problems. For example, if a replacement code does not properly deserialize just the original data and adds its own data into the mix, the game could fail to load if the mod is disabled or gone. By offering a suitable, non-intrusive alternative to make the changes modders want, Skylines Overwatch can help reducing the number of mods that override the underlying code, and by extension, the probability of broken games.
  
 ### Do I need Skylines Overwatch?
 
