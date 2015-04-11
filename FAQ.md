@@ -2,6 +2,12 @@
 
 This depends on what your mod needs. Skylines Overwatch watches over your city for active IDs in a few dozen categories, such as residents, seagulls, police cars, etc. If you need to retrieve active IDs in a monitored category, then you won't have to do much more than a simple call to Skylines Overwatch, asking for them. You no longer have to figure out how to get them and how to do it efficiently.
 
+### Wait, if all it does is keep track of active IDs, why do you say it can reduce mod conflicts?
+
+Much of the existing mods and mod ideas resolve around changing some aspect of an already created asset, such as a building, a vehicle, or a resident. Without an easy way to directly access the active IDs, many mods are overriding the underlying game code to achieve their changes in an efficient manner. However, only one mod can override one particular game code at a time. This means some mods cannot work together, even though their changes are conceptually compatible. Skylines Overwatch gives modders the ability to access active IDs easily, so many of them don't have to resort to overriding Colossal Order's code.
+
+Tying off the same vein, replacing game code can leave residual problems. For example, if a replacement code does not properly deserialize just the original data and adds its own data into the mix, the game could fail to load if the mod is disabled or gone. By offering a suitable, non-intrusive alternative to make the changes modders want, Skylines Overwatch can help reducing the number of mods that override the underlying code.
+ 
 ### Do I need Skylines Overwatch?
 
 No, you can implement everything Skylines Overwatch does by yourself. One benefit of open source projects is that you can take what you need, without having to commit to the whole project. If you choose to do that, make sure you check back regularly to see if new optimization measures have been discovered and implemented to keep your version as speedy as possible.
