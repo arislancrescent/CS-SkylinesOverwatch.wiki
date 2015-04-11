@@ -6,7 +6,17 @@ This depends on what your mod needs. Skylines Overwatch watches over your city f
 
 No, you can implement everything Skylines Overwatch does by yourself. One benefit of open source projects is that you can take what you need, without having to commit to the whole project. If you choose to do that, make sure you check back regularly to see if new optimization measures have been discovered and implemented to keep your version as speedy as possible.
 
-### Why so many animal remover mods?
+### What made you make Skylines Overwatch?
+
+While I was working on my original mods, _SOM - Services Optimization Module_ and _Kill the Seagulls!_, I encountered two challenges:
+
+1. Cities: Skylines' code does not provide for direct access to active IDs. So, instead of checking on the handful of garbage trucks that are out there, I had to loop through over 16,000 entries of potentially active vehicles just to find those 5. That's the smallest repository, too. The largest one required me to loop through over 1,000,000 entries for maybe 10 active ones.
+
+2. I had to constantly decide between quicker reaction rate and less burden on the system. This was not a trivial decision, either. On the one hand, it was bad for hearses to drive right past corpses because the mod hasn't become aware of the corpses yet; on the other hand, it was just as bad, if not worse, for larger cities to experience FPS drops sometimes reaching 20+.
+
+Skylines Overwatch solves both of these problems. For a direct comparison, take a look at the performance and reaction rate differences between the original _Kill the Seagulls!_ and the new _[ARIS] Remove Seagulls_.
+
+### Speaking of seagulls, why so many animal remover mods?
 
 These are usage samples. They are designed to demonstrate several principles of Skylines Overwatch:
 
@@ -20,4 +30,4 @@ These are usage samples. They are designed to demonstrate several principles of 
 
 ### Someone claimed Skylines Overwatch is malicious, a virus, snake oil, etc. Is it true?
 
-People have the freedom to say whatever they want, regardless of how ridiculous it may be. This is not a blackbox project; it's open source. Anyone can take a look through the code and decide for themselves whether those claims are true or not. With that said, it is my opinion that the people who are making those nonsensical claims lack in either technical competence or integrity. I sincerely hope they will soon get a job in the gaming industry or wherever they are trying so hard to get to, so they can mature as a person and grow out of petty imaginary power struggles :)
+People have the freedom to say whatever they want, regardless of how ridiculous it may be. This is not a blackbox project; it's open source. Anyone can take a look through the code and decide for themselves whether those claims are true or not. With that said, it is my opinion that the people who are making those nonsensical claims lack in either technical competence or integrity... or both. I sincerely hope they will land a job in the gaming industry soon or wherever they are trying so hard to get into, so they can mature as a person and grow out of petty imaginary power struggles over something that's supposed to be fun and enjoyable :)
