@@ -6,7 +6,7 @@ This depends on what your mod needs. Skylines Overwatch watches over your city f
 
 No, you can implement everything Skylines Overwatch does by yourself. One benefit of open source projects is that you can take what you need, without having to commit to the whole project. If you choose to do that, make sure you check back regularly to see if new optimization measures have been discovered and implemented to keep your version as speedy as possible.
 
-### Why so many animal removing mods?
+### Why so many animal remover mods?
 
 These are usage samples. They are designed to demonstrate several principles of Skylines Overwatch:
 
@@ -17,3 +17,7 @@ These are usage samples. They are designed to demonstrate several principles of 
  `Remove Seagulls` and `Remove Cows` demonstrate the first type. You can see in the code how each of them needs to enable different monitors to get the data they need. 
 
  `Remove Cows` and `Remove Pigs` demonstrate the second type. Cows and pigs are both livestock and fall under the LivestockAI class. Skylines Overwatch distinguishes them through their prefab IDs. Since monitors are on a class level, there are no specific monitors to enable when you are querying for a specific prefab type.
+
+### Someone claimed Skylines Overwatch is malicious, a virus, snake oil, etc. Is it true?
+
+People have the freedom to say whatever they want, regardless of how ridiculous it may be. This is not a blackbox project; it's open source. Anyone can take a look through the code and decide for themselves whether those claims are true or not. With that said, it is my opinion that the people who are making those nonsensical claims lack in either technical competence or integrity. I sincerely hope they will soon get a job in the gaming industry or wherever they are trying so hard to get to, so they can mature as a person and grow out of petty imaginary power struggles :)
