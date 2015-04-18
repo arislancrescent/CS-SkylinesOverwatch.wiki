@@ -4,10 +4,9 @@ Namespace: `SkylinesOverwatch`
 
 * **[[SkylinesOverwatch.Data|SkylinesOverwatch.Data]]**  
 
-* **[[SkylinesOverwatch.Settings|SkylinesOverwatch.Settings]]**  
+* **[[SkylinesOverwatch.Helper|SkylinesOverwatch.Helper]]**  
 
-* **SkylinesOverwatch.Helper**  
-Attached mods can use this to determine whether a game has been loaded using `Helper.Instance.GameLoaded`
+* **[[SkylinesOverwatch.Settings|SkylinesOverwatch.Settings]]**  
 
 ## Usage Samples
 
