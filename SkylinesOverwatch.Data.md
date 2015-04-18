@@ -53,6 +53,8 @@ Source: `Singleton<BuildingManager>.instance.m_buildings.m_buffer`
         * `ushort[] PrivateOther`  
 Want to know where all the tourists come from? Here.
 
+    * `ushort[] BuildingOther`
+
 * `ushort[] BuildingsAbandoned`
 
 * `ushort[] BuildingsWithDead`
