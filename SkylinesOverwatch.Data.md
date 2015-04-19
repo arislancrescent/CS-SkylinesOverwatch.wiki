@@ -50,8 +50,7 @@ Source: `Singleton<BuildingManager>.instance.m_buildings.m_buffer`
 
         * `ushort[] OfficeBuildings`
 
-        * `ushort[] PrivateOther`  
-Want to know where all the tourists come from? Here.
+        * `ushort[] PrivateOther` Want to know where all the tourists come from? Here.
 
     * `ushort[] BuildingOther`
 
@@ -95,8 +94,7 @@ Source: `Singleton<VehicleManager>.instance.m_vehicles.m_buffer`
 
     * `ushort[] Trains`
 
-        * `ushort[] PassengerTrains`
-This does NOT include metro trains, even though MetroTrainAI derives from PassengerTrainAI.
+        * `ushort[] PassengerTrains` This does NOT include metro trains, even though MetroTrainAI derives from PassengerTrainAI.
 
         * `ushort[] MetroTrains`
 
