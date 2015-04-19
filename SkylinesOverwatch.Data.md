@@ -95,6 +95,15 @@ Source: `Singleton<VehicleManager>.instance.m_vehicles.m_buffer`
 
     * `ushort[] Trains`
 
+        * `ushort[] PassengerTrains`
+This does NOT include metro trains, even though MetroTrainAI derives from PassengerTrainAI.
+
+        * `ushort[] MetroTrains`
+
+        * `ushort[] CargoTrains`
+
+        * `ushort[] TrainOther`
+
     * `ushort[] Aircrafts`
 
     * `ushort[] Ships`
