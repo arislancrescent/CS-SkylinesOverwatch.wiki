@@ -12,6 +12,8 @@ Namespace: `SkylinesOverwatch`
 
 * [[ARIS] Early Death](https://github.com/arislancrescent/CS-EarlyDeath)
 
+* [[ARIS] Remove Stuck Trains](https://github.com/arislancrescent/CS-RemoveStuckTrains)
+
 * [[ARIS] Remove Seagulls](https://github.com/arislancrescent/CS-RemoveSeagulls)
 
 * [[ARIS] Remove Cows](https://github.com/arislancrescent/CS-RemoveCows)
