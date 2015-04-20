@@ -2,7 +2,9 @@
 
 Namespace: `SkylinesOverwatch`
 
-* **[[SkylinesOverwatch.Data|SkylinesOverwatch.Data]]**  
+* **[[SkylinesOverwatch.Data|SkylinesOverwatch.Data]]** 
+
+    * [[Type Checkers|Type Checkers]] 
 
 * **[[SkylinesOverwatch.Helper|SkylinesOverwatch.Helper]]**  
 
