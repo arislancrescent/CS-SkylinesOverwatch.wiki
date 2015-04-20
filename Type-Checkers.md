@@ -6,138 +6,138 @@ A checker exists for all monitored types, including the `-Updated` and `-Removed
 
 ## Buildings
 
-* `public bool IsBuilding(ushort id)`              
+* `bool IsBuilding(ushort id)`              
 
-* `public bool IsBuildingUpdated(ushort id)`
+	* `bool IsPlayerBuilding(ushort id)`
 
-* `public bool IsBuildingRemoved(ushort id)`
+		* `bool IsCemetery(ushort id)`
 
-	* `public bool IsPlayerBuilding(ushort id)`
+		* `bool IsLandfillSite(ushort id)`
 
-		* `public bool IsCemetery(ushort id)`
+		* `bool IsFireStation(ushort id)`
 
-		* `public bool IsLandfillSite(ushort id)`
+		* `bool IsPoliceStation(ushort id)`
 
-		* `public bool IsFireStation(ushort id)`
+		* `bool IsHospital(ushort id)`
 
-		* `public bool IsPoliceStation(ushort id)`
+		* `bool IsPark(ushort id)`
 
-		* `public bool IsHospital(ushort id)`
+		* `bool IsPlayerOther(ushort id)`
 
-		* `public bool IsPark(ushort id)`
+	* `bool IsPrivateBuilding(ushort id)`
 
-		* `public bool IsPlayerOther(ushort id)`
+		* `bool IsResidentialBuilding(ushort id)`
 
-	* `public bool IsPrivateBuilding(ushort id)`
+		* `bool IsCommercialBuilding(ushort id)`
 
-		* `public bool IsResidentialBuilding(ushort id)`
+		* `bool IsIndustrialBuilding(ushort id)`
 
-		* `public bool IsCommercialBuilding(ushort id)`
+		* `bool IsOfficeBuilding(ushort id)`
 
-		* `public bool IsIndustrialBuilding(ushort id)`
+		* `bool IsPrivateOther(ushort id)`
 
-		* `public bool IsOfficeBuilding(ushort id)`
+	* `bool IsBuildingOther(ushort id)`
 
-		* `public bool IsPrivateOther(ushort id)`
+* `bool IsBuildingsAbandoned(ushort id)`
 
-	* `public bool IsBuildingOther(ushort id)`
+* `bool IsBuildingsWithDead(ushort id)`
 
-* `public bool IsBuildingsAbandoned(ushort id)`
+* `bool IsBuildingsWithGarbage(ushort id)`
 
-* `public bool IsBuildingsWithDead(ushort id)`
+* `bool IsBuildingsWithFire(ushort id)`
 
-* `public bool IsBuildingsWithGarbage(ushort id)`
+* `bool IsBuildingsWithCrime(ushort id)`
 
-* `public bool IsBuildingsWithFire(ushort id)`
+* `bool IsBuildingsWithSick(ushort id)`
 
-* `public bool IsBuildingsWithCrime(ushort id)`
+* `bool IsBuildingUpdated(ushort id)`
 
-* `public bool IsBuildingsWithSick(ushort id)`
+* `bool IsBuildingRemoved(ushort id)`
 
 ## Vehicles
 
-* `public bool IsVehicle(ushort id)`
+* `bool IsVehicle(ushort id)`
 
-* `public bool IsVehicleUpdated(ushort id)`
+	* `bool IsCar(ushort id)`
 
-* `public bool IsVehicleRemoved(ushort id)`
+		* `bool IsHearse(ushort id)`
 
-	* `public bool IsCar(ushort id)`
+		* `bool IsGarbageTruck(ushort id)`
 
-		* `public bool IsHearse(ushort id)`
+		* `bool IsFireTruck(ushort id)`
 
-		* `public bool IsGarbageTruck(ushort id)`
+		* `bool IsPoliceCar(ushort id)`
 
-		* `public bool IsFireTruck(ushort id)`
+		* `bool IsAmbulance(ushort id)`
 
-		* `public bool IsPoliceCar(ushort id)`
+		* `bool IsBuse(ushort id)`
 
-		* `public bool IsAmbulance(ushort id)`
+		* `bool IsCarOther(ushort id)`
 
-		* `public bool IsBuse(ushort id)`
+	* `bool IsTrain(ushort id)`
 
-		* `public bool IsCarOther(ushort id)`
+		* `bool IsPassengerTrain(ushort id)`
 
-	* `public bool IsTrain(ushort id)`
+		* `bool IsMetroTrain(ushort id)`
 
-		* `public bool IsPassengerTrain(ushort id)`
+		* `bool IsCargoTrain(ushort id)`
 
-		* `public bool IsMetroTrain(ushort id)`
+		* `bool IsTrainOther(ushort id)`
 
-		* `public bool IsCargoTrain(ushort id)`
+	* `bool IsAircraf(ushort id)`
 
-		* `public bool IsTrainOther(ushort id)`
+	* `bool IsShip(ushort id)`
 
-	* `public bool IsAircraf(ushort id)`
+	* `bool IsVehicleOther(ushort id)`
 
-	* `public bool IsShip(ushort id)`
+* `bool IsVehicleUpdated(ushort id)`
 
-	* `public bool IsVehicleOther(ushort id)`
+* `bool IsVehicleRemoved(ushort id)`
 
 ## Humans
 
-* `public bool IsHuman(uint id)`
+* `bool IsHuman(uint id)`
 
-* `public bool IsHumanUpdated(uint id)`
+	* `bool IsResident(uint id)`
 
-* `public bool IsHumanRemoved(uint id)`
+	* `bool IsServicePerson(uint id)`
 
-	* `public bool IsResident(uint id)`
+	* `bool IsTourist(uint id)`
 
-	* `public bool IsServicePerson(uint id)`
+	* `bool IsHumanOther(uint id)`
 
-	* `public bool IsTourist(uint id)`
+* `bool IsHumanUpdated(uint id)`
 
-	* `public bool IsHumanOther(uint id)`
+* `bool IsHumanRemoved(uint id)`
 
 ## Animals
 
-* `public bool IsAnimal(ushort id)`
+* `bool IsAnimal(ushort id)`
 
-* `public bool IsAnimalUpdated(ushort id)`
+	* `bool IsBird(ushort id)`
 
-* `public bool IsAnimalRemoved(ushort id)`
+		* `bool IsSeagull(ushort id)`
 
-	* `public bool IsBird(ushort id)`
+	* `bool IsLivestock(ushort id)`
 
-		* `public bool IsSeagull(ushort id)`
+		* `bool IsCow(ushort id)`
 
-	* `public bool IsLivestock(ushort id)`
+		* `bool IsPig(ushort id)`
 
-		* `public bool IsCow(ushort id)`
+	* `bool IsPet(ushort id)`
 
-		* `public bool IsPig(ushort id)`
+		* `bool IsDog(ushort id)`
 
-	* `public bool IsPet(ushort id)`
+	* `bool IsWildlife(ushort id)`
 
-		* `public bool IsDog(ushort id)`
+		* `bool IsWolf(ushort id)`
 
-	* `public bool IsWildlife(ushort id)`
+		* `bool IsBear(ushort id)`
 
-		* `public bool IsWolf(ushort id)`
+		* `bool IsMoose(ushort id)`
 
-		* `public bool IsBear(ushort id)`
+	* `bool IsAnimalOther(ushort id)`
 
-		* `public bool IsMoose(ushort id)`
+* `bool IsAnimalUpdated(ushort id)`
 
-	* `public bool IsAnimalOther(ushort id)`
+* `bool IsAnimalRemoved(ushort id)`
