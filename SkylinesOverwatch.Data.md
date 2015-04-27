@@ -38,6 +38,8 @@ Source: `Singleton<BuildingManager>.instance.m_buildings.m_buffer`
 
         * `ushort[] Parks`
 
+        * `ushort[] PowerPlants`
+
         * `ushort[] PlayerOther`
 
     * `ushort[] PrivateBuildings`
