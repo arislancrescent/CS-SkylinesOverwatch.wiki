@@ -22,6 +22,8 @@ A checker exists for all monitored types, including the `-Updated` and `-Removed
 
 		* `bool IsPark(ushort id)`
 
+		* `bool IsPowerPlant(ushort id)`
+
 		* `bool IsPlayerOther(ushort id)`
 
 	* `bool IsPrivateBuilding(ushort id)`
