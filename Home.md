@@ -14,6 +14,8 @@ Namespace: `SkylinesOverwatch`
 
 * [[ARIS] Early Death](https://github.com/arislancrescent/CS-EarlyDeath)
 
+* [[ARIS] Enhanced Hearse AI](https://github.com/arislancrescent/CS-EnhancedHearseAI)
+
 * [[ARIS] Remove Stuck Vehicles](https://github.com/arislancrescent/CS-RemoveStuckVehicles)
 
 * [[ARIS] Remove Seagulls](https://github.com/arislancrescent/CS-RemoveSeagulls)
