@@ -58,6 +58,8 @@ Source: `Singleton<BuildingManager>.instance.m_buildings.m_buffer`
 
 * `ushort[] BuildingsAbandoned`
 
+* `ushort[] BuildingsBurnedDown`
+
 * `ushort[] BuildingsWithDead`
 
 * `ushort[] BuildingsWithGarbage`
@@ -67,6 +69,12 @@ Source: `Singleton<BuildingManager>.instance.m_buildings.m_buffer`
 * `ushort[] BuildingsWithCrime`
 
 * `ushort[] BuildingsWithSick`
+
+* `ushort[] BuildingsCapacityStep1`
+
+* `ushort[] BuildingsCapacityStep2`
+
+* `ushort[] BuildingsCapacityFull`
 
 * `ushort[] BuildingsUpdated`  
 
