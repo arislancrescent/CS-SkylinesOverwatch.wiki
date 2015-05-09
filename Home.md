@@ -12,9 +12,11 @@ Namespace: `SkylinesOverwatch`
 
 ## Usage Samples
 
-* [[ARIS] Early Death](https://github.com/arislancrescent/CS-EarlyDeath)
+* [[ARIS] Enhanced Garbage Truck AI](https://github.com/arislancrescent/CS-EnhancedGarbageTruckAI)
 
 * [[ARIS] Enhanced Hearse AI](https://github.com/arislancrescent/CS-EnhancedHearseAI)
+
+* [[ARIS] Early Death](https://github.com/arislancrescent/CS-EarlyDeath)
 
 * [[ARIS] Remove Stuck Vehicles](https://github.com/arislancrescent/CS-RemoveStuckVehicles)
 
