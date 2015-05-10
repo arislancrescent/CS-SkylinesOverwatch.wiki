@@ -76,6 +76,8 @@ Source: `Singleton<BuildingManager>.instance.m_buildings.m_buffer`
 
 * `ushort[] BuildingsCapacityFull`
 
+* `ushort[] BuildingsAdded`  
+
 * `ushort[] BuildingsUpdated`  
 
 * `ushort[] BuildingsRemoved`  
