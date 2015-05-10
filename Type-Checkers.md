@@ -60,6 +60,8 @@ A checker exists for all monitored types, including the `-Updated` and `-Removed
 
 * `bool IsBuildingCapacityFull(ushort id)`
 
+* `bool IsBuildingAdded(ushort id)`
+
 * `bool IsBuildingUpdated(ushort id)`
 
 * `bool IsBuildingRemoved(ushort id)`
